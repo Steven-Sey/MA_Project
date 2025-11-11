@@ -22,7 +22,7 @@ class _SplashPageState extends State<SplashPage> {
     return Scaffold(
       body: Center(
         child: Image.asset(
-          'assets/Logo/Logo.png', // make sure path exists in pubspec.yaml
+          'assets/Logo/Logo.png',
           width: 200,
           height: 200,
           fit: BoxFit.contain,
